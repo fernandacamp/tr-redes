@@ -2,8 +2,9 @@
   "name": "tr-redes",
   "private": true,
   "scripts": {
-    "postinstall": "npm install --prefix app",
+    "postinstall": "npm install --prefix app && npm install --prefix server",
     "start": "npm start --prefix app",
+    "start:server": "npm start --prefix server",
     "build": "npm run build --prefix app"
   }
 }
