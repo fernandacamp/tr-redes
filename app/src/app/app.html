@@ -1,6 +1,6 @@
 <main class="layout">
   <header class="header">
-    <div><p class="eyebrow"></p><h1>Gerenciador de tarefas</h1><p>As alterações aparecem em todos os clientes conectados.</p></div>
+    <div><p class="eyebrow"></p><h1>Gerenciador de tarefas</h1></div>
     <span class="connection" [class.online]="service.connection() === 'connected'">{{ service.connection() === 'connected' ? 'Conectado' : service.connection() === 'connecting' ? 'Conectando…' : 'Desconectado' }}</span>
   </header>
   @if (service.error()) { <div class="error" role="alert">{{ service.error() }}</div> }
